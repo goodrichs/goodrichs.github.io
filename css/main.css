@@ -297,6 +297,15 @@ a:visited {
   animation: heroFadeUp 0.8s 0.2s ease both;
 }
 
+/* Retired tagline, struck through before the current one */
+.tagline-old {
+  opacity: 0.6;
+  margin-right: 0.6em;
+  text-decoration: line-through;
+  text-decoration-color: var(--color-accent);
+  text-decoration-thickness: 0.15em;
+}
+
 @keyframes heroFadeUp {
   from {
     opacity: 0;
