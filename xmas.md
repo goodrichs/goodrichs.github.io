@@ -45,11 +45,11 @@ The 2025 Holiday Letter is here, so <a href='/xmas/2025/christmas2025.pdf'> dive
   </li>
   <li style="background: url(/images/xmas2014/main.jpg) left center/cover no-repeat">
     <span class="post-date">December 25, 2014 </span>
-      <a class="post-link" href="/xmas/2012">2014: Timey, Wimey Christmas</a>
+      <a class="post-link" href="/xmas/2014">2014: Timey, Wimey Christmas</a>
   </li>
   <li style="background: url(/images/xmas2013/witw.jpg) left center/cover no-repeat">
     <span class="post-date">December 25, 2013 </span>
-      <a class="post-link" href="/xmas/2012">2013: The Horde of the Things</a>
+      <a class="post-link" href="/xmas/2013">2013: The Horde of the Things</a>
   </li>
   <li style="background: url(/images/xmas2012/wanted.jpg) left center/cover no-repeat">
     <span class="post-date">December 25, 2012 </span>
