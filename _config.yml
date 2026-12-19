@@ -1,7 +1,8 @@
 # Site settings
 title: Goodrichs.net
 email: glenn@goodrichs.net
-description: "4. Loud. Kids."
+description: "5. Loud. Adults. (And Jill)"
+old_tagline: "4. Loud. Kids."   # shown struck through before the description
 baseurl: ""
 url: "https://goodrichs.net"
 
