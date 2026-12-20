@@ -5,7 +5,7 @@ permalink: /xmas/
 ---
 
 <p class='xmas-blurb'>
-The 2026 Holiday Letter is here, anime-style! <a href='/xmas/2026/'>Press start</a> and follow Team Goodrich 6 (plus two dogs, two cats, and one tiger) on a quest to Japan for the holidays.
+The 2026 Holiday Letter is here, anime-style! <a href='/xmas/2026/'>Click here</a> and follow Team Goodrich 6 (plus two dogs, two cats, and one tiger) on a quest to Japan for the holidays.
 </p>
 
 # The Posts of Christmas Past
