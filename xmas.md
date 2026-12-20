@@ -5,12 +5,16 @@ permalink: /xmas/
 ---
 
 <p class='xmas-blurb'>
-The 2025 Holiday Letter is here, so <a href='/xmas/2025/christmas2025.pdf'> dive in</a> to a world of swarming ants, cat accountants, sitcoms, and college essays. (note: This is a PDF, so if doesn't show in the brower, it may download to your computer. Check your downloads folder.)
+The 2026 Holiday Letter is here, anime-style! <a href='/xmas/2026/'>Press start</a> and follow Team Goodrich 6 (plus two dogs, two cats, and one tiger) on a quest to Japan for the holidays.
 </p>
 
 # The Posts of Christmas Past
 
 <ul class="posts">
+  <li style="background: url(/images/xmas2026/square.png) left center/cover no-repeat">
+    <span class="post-date">December 25, 2026 </span>
+      <a class="post-link" href="/xmas/2026/">2026: Team Goodrich 6 Goes to Japan</a>
+  </li>
   <li style="background: url(/images/xmas2025/square.jpg) left center/cover no-repeat">
     <span class="post-date">December 25, 2025 </span>
       <a class="post-link" href="/xmas/2025/christmas2025.pdf">2025: It's a Big Bag Holiday </a>
